@@ -1,0 +1,76 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NN Servic — Контакты</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav class="navbar is-fixed-top has-shadow" role="navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item logo" href="index.html">NN Servic</a>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navMenu">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="navMenu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="about.html">О нас</a>
+          <a class="navbar-item" href="services.html">Услуги</a>
+          <a class="navbar-item" href="contact.html">Контакты</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section mt-6">
+    <div class="container">
+      <h1 class="title">Контакты</h1>
+      <div class="columns">
+        <div class="column is-6">
+          <form id="contactForm">
+            <div class="field">
+              <label class="label">Ваше имя</label>
+              <div class="control"><input id="name" class="input" type="text" placeholder="Иван Иванов" required /></div>
+            </div>
+
+            <div class="field">
+              <label class="label">Email</label>
+              <div class="control"><input id="email" class="input" type="email" placeholder="name@example.com" required /></div>
+            </div>
+
+            <div class="field">
+              <label class="label">Сообщение</label>
+              <div class="control"><textarea id="message" class="textarea" placeholder="Опишите проблему или желаемую услугу" required></textarea></div>
+            </div>
+
+            <div class="field">
+              <div class="control"><button type="submit" class="button is-primary">Отправить</button></div>
+            </div>
+          </form>
+
+          <div class="box mt-4">
+            <p><strong>Адрес:</strong> Дом пушкина калатушкина 12</p>
+            <p><strong>Телефон:</strong> +7 (777) 000-0000</p>
+            <p><strong>Режим работы:</strong> Пн–Пт 9:00–19:00, Сб 10:00–16:00</p>
+          </div>
+        </div>ы
+
+        <div class="column is-6">
+          <div class="box">
+            <iframe src="https://maps.google.com/maps?q=Almaty&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0; width:100%; height:350px;" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="content has-text-centered">© NN Servic</div></div></footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

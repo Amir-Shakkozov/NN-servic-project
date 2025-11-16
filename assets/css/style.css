@@ -1,0 +1,44 @@
+/* assets/css/style.css */
+:root{
+  --brand: #0b3d91; /* deep blue */
+  --accent: #ff7a18; /* warm orange */
+  --muted: #6b6b6b;
+}
+
+html, body { height: 100%; }
+body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+
+/* Logo */
+.logo{ font-weight:700; color:var(--brand); font-size:1.2rem; }
+
+/* Navbar tweaks */
+.navbar.is-fixed-top { background: #fff; }
+.navbar .button.is-primary.is-inverted { border: 1px solid var(--brand); color:var(--brand); }
+
+/* Hero */
+.hero-landing{
+  background-image: linear-gradient(rgb(252, 252, 252), rgba(10, 10, 10, 0.293)),
+    url('');
+  background-size:cover; background-position:center;
+}
+.hero-landing .title{ color:#0b3d91; }
+.hero-landing .subtitle{ color:#4b4b4b; }
+.hero-card{ box-shadow: 0 10px 30px rgba(10,10,10,0.08); }
+
+/* Services */
+.service h4{ color:var(--brand); }
+
+/* Feature box */
+.features-box{ background: linear-gradient(90deg, rgba(255,255,255,0.6), rgba(250,250,250,0.6)); }
+
+/* Footer */
+.footer{ background:#fafafa; padding:3rem 1.5rem; }
+
+/* Responsive spacing adjustments */
+.mt-6{ margin-top:4.5rem; }
+
+/* Small screens */
+@media screen and (max-width: 768px){
+  .hero-landing{ padding:2rem 1rem; }
+  .logo{ font-size:1rem }
+}
